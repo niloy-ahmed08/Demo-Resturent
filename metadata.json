@@ -1,0 +1,6 @@
+{
+  "name": "সম্পদ চাইনিজ রেস্তোরাঁ — SHAMPAD CHINESE RESTAURANT",
+  "description": "স্বাদ ও মানের অনন্য মেলবন্ধন — ফাস্ট ফুড, চাইনিজ ও বাংলা খাবারের আধুনিক নিউ লাক্সারি রেস্তোরাঁ এবং অনলাইন অর্ডারিং সিস্টেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

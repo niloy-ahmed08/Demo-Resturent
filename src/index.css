@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #0f0f12;
+    --bg-secondary: #141418;
+    --surface-card: #1c1c22;
+    --border-subtle: #2c2c35;
+    --accent-gold: #facc15;
+    --accent-amber: #fbbf24;
+    --accent-red: #dc2626;
+    --text-primary: #ffffff;
+    --text-secondary: #e5e7eb;
+    --text-muted: #9ca3af;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0f0f12;
+  }
+
+  body {
+    font-family: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+    background-color: #0f0f12;
+    color: #e5e7eb;
+  }
+
+  .font-display {
+    font-family: 'Noto Serif Bengali', 'Playfair Display', Georgia, serif;
+  }
+
+  .font-body {
+    font-family: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2c2c35;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f4c;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom React-Toastify dark restaurant theme */
+.Toastify__toast-container--top-right {
+  top: 4.5rem;
+}
+
+@media (max-width: 480px) {
+  .Toastify__toast-container--top-right {
+    top: 4.25rem;
+    left: 0.75rem;
+    right: 0.75rem;
+    width: auto;
+    padding: 0;
+  }
+}
+
+.Toastify__toast-theme--dark {
+  background: #1c1c22;
+  color: #ffffff;
+  border: 1px solid #2c2c35;
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.75);
+  font-family: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+}
+
+.Toastify__toast--success,
+.Toastify__toast--info {
+  border-color: rgba(250, 204, 21, 0.45);
+}
+
+.Toastify__toast--warning {
+  border-color: rgba(245, 158, 11, 0.5);
+}
+
+.Toastify__progress-bar--success,
+.Toastify__progress-bar--info {
+  background: #facc15;
+}
+
+.Toastify__progress-bar--error {
+  background: #ef4444;
+}
+
